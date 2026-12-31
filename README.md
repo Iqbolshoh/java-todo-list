@@ -15,24 +15,24 @@
 - [Features](#-features)
 - [Screenshots](#-screenshots)
 - [How to Use](#-how-to-use)
-- [Getting Started](#️-getting-started)
+- [Getting Started](#-getting-started)
 - [Project Structure](#-project-structure)
-- [Technologies Used](#-technologies-used)
+- [Tech Stack](#-tech-stack)
 - [Contributing](#-contributing)
 - [License](#-license)
 - [Connect with Me](#-connect-with-me)
 
-## 🚀 Features
+## ✨ Features
 
-- **Add tasks** with a text and a due date: click **Add** or just press **Enter** in either field.
-- **Date check**: the due date must be a real date in `dd-mm-yyyy` format (`31-02-2027` is rejected with a message).
-- **Mark as completed**: **Completed** toggles the selected task between `✗` (open, red) and `✓` (done, green).
-- **Edit**: change the text and due date of the selected task; the dialogs start with the current values.
-- **Remove**: delete the selected task.
-- **Save and reload**: **Save** writes every task to `tasks.txt`; the file is read back automatically on the next start.
-- **Zero setup**: one `Main.java`, compiled with `javac`, runs on any JDK 8 or newer.
+- ➕ **Add tasks** with a text and a due date: click **Add** or just press **Enter** in either field.
+- 📅 **Date check**: the due date must be a real date in `dd-mm-yyyy` format (`31-02-2027` is rejected with a message).
+- ✅ **Mark as completed**: **Completed** toggles the selected task between `✗` (open, red) and `✓` (done, green).
+- ✏️ **Edit**: change the text and due date of the selected task; the dialogs start with the current values.
+- 🗑️ **Remove**: delete the selected task.
+- 💾 **Save and reload**: **Save** writes every task to `tasks.txt`; the file is read back automatically on the next start.
+- ⚡ **Zero setup**: one `Main.java`, compiled with `javac`, runs on any JDK 8 or newer.
 
-## 👀 Screenshots
+## 📸 Screenshots
 
 | Empty list | Typing a new task |
 | :---: | :---: |
@@ -61,7 +61,7 @@ Tasks that are not saved are lost when the window is closed. `tasks.txt` is a pl
 1	02-01-2027	Buy groceries for the week
 ```
 
-## 🛠️ Getting Started
+## 🚀 Getting Started
 
 ### Requirements
 
@@ -93,7 +93,7 @@ java -cp out Main
 
 The repository also contains an IntelliJ IDEA project (`.idea/`, `java-todo-list.iml`): open the folder and run `Main`.
 
-## 📂 Project Structure
+## 🗂 Project Structure
 
 ```
 java-todo-list/
@@ -108,15 +108,15 @@ java-todo-list/
 └── README.md
 ```
 
-## 🖥 Technologies Used
+## 🛠 Tech Stack
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Swing](https://img.shields.io/badge/Swing-007396?style=for-the-badge&logo=java&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 
-- **Swing**: `JList` with a `DefaultListModel`, `JTextField`, `JButton`, `JOptionPane` dialogs
-- **java.time**: strict `dd-MM-uuuu` date parsing
-- **java.nio.file**: saving and loading `tasks.txt`
+- 🎨 **Swing**: `JList` with a `DefaultListModel`, `JTextField`, `JButton`, `JOptionPane` dialogs
+- 🕒 **java.time**: strict `dd-MM-uuuu` date parsing
+- 📁 **java.nio.file**: saving and loading `tasks.txt`
 
 ## 🤝 Contributing
 
@@ -133,7 +133,7 @@ Contributions are welcome! Some ideas:
 3. Commit your changes: `git commit -m "Add my idea"`.
 4. Push the branch and open a pull request.
 
-## 📜 License
+## 📄 License
 
 This project is open-source and available under the [MIT License](./LICENSE).
 
